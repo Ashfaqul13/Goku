@@ -96,7 +96,7 @@ func ValidateYAML(data []byte) error {
 }
 
 // FormatJSON pretty-prints JSON
-func FormatJSON(data []byte) ([]byte, error) {
+func ExecuteFormatJSON(data []byte) ([]byte, error) {
 	var v interface{}
 	if err := json.Unmarshal(data, &v); err != nil {
 		return nil, fmt.Errorf("failed to parse JSON: %w", err)
@@ -105,7 +105,7 @@ func FormatJSON(data []byte) ([]byte, error) {
 }
 
 // FormatYAML normalizes and re-serializes YAML
-func FormatYAML(data []byte) ([]byte, error) {
+func ExecuteFormatYAML(data []byte) ([]byte, error) {
 	var v interface{}
 	if err := yaml.Unmarshal(data, &v); err != nil {
 		return nil, fmt.Errorf("failed to parse YAML: %w", err)

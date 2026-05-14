@@ -35,9 +35,9 @@ Examples:
 		var result []byte
 		switch format {
 		case converter.FormatJSON:
-			result, err = converter.FormatJSON(data)
+			result, err = converter.ExecuteFormatJSON(data)
 		case converter.FormatYAML:
-			result, err = converter.FormatYAML(data)
+			result, err = converter.ExecuteFormatYAML(data)
 		}
 		if err != nil {
 			return fmt.Errorf("format failed: %w", err)
