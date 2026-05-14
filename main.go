@@ -1,6 +1,6 @@
 package main
 
-import "github.com/yourname/goku/cmd"
+import "github.com/Ashfaqul13/Goku/cmd"
 
 func main() {
 	cmd.Execute()

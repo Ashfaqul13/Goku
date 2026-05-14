@@ -4,8 +4,8 @@ import (
 	"fmt"
 	"os"
 
+	"github.com/Ashfaqul13/Goku/internal/converter"
 	"github.com/spf13/cobra"
-	"github.com/yourname/goku/internal/converter"
 )
 
 var convertInputFile string
